@@ -143,7 +143,7 @@ jobs:
 
       - name: Reassemble split blend files
         run: |
-          for base in court_anim party_anim; do
+          for base in court_anim party_anim court_anim_90s party_anim_90s; do
             if ls scenes/${base}.blend.b64.part-* 1> /dev/null 2>&1; then
               cat scenes/${base}.blend.b64.part-* > scenes/${base}.blend.b64
             fi

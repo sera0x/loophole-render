@@ -84,7 +84,7 @@ on:
         description: 'Blend file in scenes/'
         required: true
         type: choice
-        options: [bakery_anim.blend, court_anim.blend, party_anim.blend]
+        options: [bakery_anim.blend, court_anim.blend, party_anim.blend, bakery_anim_90s.blend, court_anim_90s.blend, party_anim_90s.blend]
       start_frame:
         description: 'First frame to render'
         required: true

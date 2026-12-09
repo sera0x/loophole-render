@@ -84,7 +84,7 @@ on:
         description: 'Blend file in scenes/'
         required: true
         type: choice
-        options: [bakery_anim.blend, court_anim.blend, party_anim.blend, bakery_anim_90s.blend, court_anim_90s.blend, party_anim_90s.blend]
+        options: [bakery_anim.blend, court_anim.blend, party_anim.blend, bakery_anim_90s.blend, court_anim_90s.blend, party_anim_90s.blend, bakery_s19_morning.blend, court_s20_morning.blend]
       start_frame:
         description: 'First frame to render'
         required: true
@@ -143,7 +143,7 @@ jobs:
 
       - name: Reassemble split blend files
         run: |
-          for base in court_anim party_anim court_anim_90s party_anim_90s; do
+          for base in court_anim party_anim court_anim_90s party_anim_90s bakery_s19_morning court_s20_morning; do
             if ls scenes/${base}.blend.b64.part-* 1> /dev/null 2>&1; then
               cat scenes/${base}.blend.b64.part-* > scenes/${base}.blend.b64
             fi

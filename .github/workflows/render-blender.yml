@@ -1,80 +1,3 @@
-# GitHub Actions Blender render — Loophole Script 3
-#
-# WHAT THIS IS
-# Renders Blender Eevee frames on GitHub's free hosted runners, split across
-# up to 20 parallel jobs. The repo MUST be PUBLIC: standard runners are free
-# and unlimited on public repos (verified on docs.github.com, 2026-12-09).
-# No card, no phone, no minutes cap. Each public-repo runner is 4 vCPU /
-# 16 GB RAM (ubuntu-latest, Ubuntu 24.04).
-#
-# EXPECTED SPEED (reasoned, not yet measured on a runner)
-# Dev VM does bakery frames at ~25s/f on 4 cores. A 4-vCPU Azure runner
-# should be in the same ballpark (+/-30%). Remaining Script 3 work is
-# ~578 frames; split 20 ways that's ~29 frames/job = ~12 min render +
-# ~3 min setup per job, so ~15 min wall clock vs ~4h on the dev VM alone.
-# ALWAYS do the 5-frame test run first (see below) to measure the real
-# per-frame speed and to check the test frame matches the dev VM's frame.
-#
-# NOTE ON BLEND STORAGE (added 2026-12-09)
-# The .blend files are binary, and the GitHub connector used to upload them
-# cannot carry binary files (push_files is UTF-8 only; create_or_update_file
-# takes a JSON string). So the scenes are committed base64-encoded as
-# scenes/*.blend.b64, and the workflow decodes them (see the "Decode blend
-# files" step below) before rendering. The decoded bytes are identical to
-# the originals (verified by sha256 round-trip before upload).
-# Court/party .b64 files are SPLIT into ~3MB parts (court_anim.blend.b64.part-*
-# and party_anim.blend.b64.part-*) because the upload transport rejects
-# bodies above ~5MB (bakery at 4.3MB fit whole; court at 6.8MB did not).
-# The workflow reassembles the parts before decoding (see the
-# "Reassemble split blend files" step). Parts reassemble byte-identically
-# (sha256-verified 2026-12-09).
-#
-# SETUP
-# 1. Create a PUBLIC repo (e.g. sera0x/loophole-render).
-# 2. Commit this file as .github/workflows/render-blender.yml
-# 3. Commit the .blend files under scenes/ (bakery_anim.blend 3.2MB,
-#    court_anim.blend 5.0MB, party_anim.blend 5.9MB). They become public —
-#    the user must be OK with that.
-# 4. Run it from the Actions tab (workflow_dispatch) or via gh:
-#      gh workflow run render-blender.yml -f blend=bakery_anim.blend \
-#        -f start_frame=51 -f end_frame=55 -f chunks=1
-#
-# TEST FIRST (one 5-frame run, ~2-3 min):
-#   blend=bakery_anim.blend, start_frame=51, end_frame=55, chunks=1
-#   Download the artifact, compare f0051.png against the dev VM's
-#   frames/bakery/f0051.png, and read the job log for the real s/frame.
-#   Only then fire the full ranges.
-#
-# REMAINING SCRIPT 3 RANGES (as of 2026-12-09 00:24 WAT, 651/1229 done):
-#   bakery_anim.blend  51-264    (214 frames)
-#   bakery_anim.blend  865-1021  (157 frames)
-#   court_anim.blend   1022-1102 (81 frames)
-#   bakery_anim.blend  1103-1228 (126 frames)
-#   (court 265-538 and party 539-864 are done on the dev VM.)
-#   Run the workflow once per range with chunks=20.
-#
-# FETCHING FRAMES (artifacts are the bottleneck, not minutes):
-# GitHub Free allows 500 MB of artifact storage, shared with Packages.
-# ~578 PNGs at ~1.5 MB = ~870 MB total, so DO NOT leave artifacts sitting.
-# Download each job's artifact as it finishes, then delete it:
-#   gh run download <RUN_ID> --pattern 'frames-*' --dir frames
-#   gh api repos/<owner>/<repo>/actions/artifacts --paginate \
-#     -q '.artifacts[] | .id' \
-#     | xargs -I{} gh api -X DELETE repos/<owner>/<repo>/actions/artifacts/{}
-# retention-days: 1 below also auto-cleans anything forgotten.
-#
-# TERMS RISK (read this before running)
-# GitHub's Terms for Additional Products (effective 2026-08-27) forbid using
-# Actions for "any other activity unrelated to the production, testing,
-# deployment, or publication of the software project associated with the
-# repository", with penalties up to repo disabling or account suspension.
-# This workflow stays on the safe side of that line ONLY if the repo is the
-# genuine Loophole video project (scripts + .blend sources + this workflow)
-# and the workflow renders that project's own frames. Do not use the repo
-# as a general render farm for unrelated work, and do not run it 24/7.
-# If GitHub ever flags it, CircleCI's open-source program (400k credits/mo
-# on public repos, no card) is the backup — same matrix idea, Docker Large.
-
 name: render-blender
 
 on:
@@ -84,7 +7,7 @@ on:
         description: 'Blend file in scenes/'
         required: true
         type: choice
-        options: [bakery_anim.blend, court_anim.blend, party_anim.blend, bakery_anim_90s.blend, court_anim_90s.blend, party_anim_90s.blend, bakery_s19_morning.blend, court_s20_morning.blend, bus_anim.blend]
+        options: [bakery_anim.blend, court_anim.blend, party_anim.blend, bakery_anim_90s.blend, court_anim_90s.blend, party_anim_90s.blend, bakery_s19_morning.blend, court_s20_morning.blend, bus_anim.blend, forgets_anim.blend]
       start_frame:
         description: 'First frame to render'
         required: true
@@ -100,34 +23,43 @@ on:
         required: true
         type: number
         default: 20
+  push:
+    paths:
+      - 'render-request.json'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   prepare:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.make.outputs.matrix }}
+      blend: ${{ steps.make.outputs.blend }}
     steps:
+      - uses: actions/checkout@v4
       - id: make
         run: |
           python3 - <<'PY'
           import json, math, os
-          start = int("${{ inputs.start_frame }}")
-          end = int("${{ inputs.end_frame }}")
-          n = max(1, min(20, int("${{ inputs.chunks }}")))
+          if os.environ.get("GITHUB_EVENT_NAME") == "push":
+              req = json.load(open("render-request.json"))
+              blend, start, end, n = req["blend"], req["start_frame"], req["end_frame"], req.get("chunks", 20)
+          else:
+              blend = "${{ inputs.blend }}"
+              start, end, n = int("${{ inputs.start_frame }}"), int("${{ inputs.end_frame }}"), int("${{ inputs.chunks }}")
+          n = max(1, min(20, n))
           total = end - start + 1
           size = math.ceil(total / n)
-          chunks = []
-          s = start
+          chunks, s = [], start
           while s <= end:
               e = min(end, s + size - 1)
               chunks.append({"start": s, "end": e})
               s = e + 1
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write("matrix=" + json.dumps({"chunk": chunks}) + "\n")
-          print(f"{total} frames -> {len(chunks)} chunks")
+              f.write("blend=" + blend + "\n")
+          print(blend, total, "frames ->", len(chunks), "chunks")
           PY
 
   render:
@@ -143,7 +75,7 @@ jobs:
 
       - name: Reassemble split blend files
         run: |
-          for base in court_anim party_anim court_anim_90s party_anim_90s bakery_s19_morning court_s20_morning bus_anim; do
+          for base in court_anim party_anim court_anim_90s party_anim_90s bakery_s19_morning court_s20_morning bus_anim forgets_anim; do
             if ls scenes/${base}.blend.b64.part-* 1> /dev/null 2>&1; then
               cat scenes/${base}.blend.b64.part-* > scenes/${base}.blend.b64
             fi
@@ -174,7 +106,7 @@ jobs:
       - name: Render frames ${{ matrix.chunk.start }}-${{ matrix.chunk.end }}
         run: |
           mkdir -p out
-          xvfb-run -a "$BLENDER" -b "scenes/${{ inputs.blend }}" \
+          time xvfb-run -a "$BLENDER" -b "scenes/${{ needs.prepare.outputs.blend }}" \
             -E BLENDER_EEVEE \
             -o "$GITHUB_WORKSPACE/out/f####" -F JPEG \
             -s ${{ matrix.chunk.start }} -e ${{ matrix.chunk.end }} -a
@@ -186,3 +118,24 @@ jobs:
           name: frames-${{ matrix.chunk.start }}-${{ matrix.chunk.end }}
           path: out/
           retention-days: 1
+
+  collect:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+      - name: Tar and publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls frames | wc -l
+          tar -cf frames.tar -C frames .
+          ls -la frames.tar
+          gh release create "render-${{ github.run_id }}" frames.tar \
+            --repo "${{ github.repository }}" \
+            --title "render ${{ github.run_id }}" \
+            --notes "frames for run ${{ github.run_id }}"

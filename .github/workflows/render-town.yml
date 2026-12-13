@@ -19,7 +19,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os
-          segs = list(range(58))
+          segs = list(range(63))
           n = 20
           chunks = [segs[i::n] for i in range(n)]
           matrix = {"chunk": [{"id": i, "segs": ",".join(map(str, c))} for i, c in enumerate(chunks)]}
@@ -42,19 +42,19 @@ jobs:
       - name: Clone Town Story Engine and overlay cafeteria
         run: |
           git clone -q --depth 1 https://github.com/CocajolaOffical/town-story-engine.git engine
-          cp nobody/blender_render.py engine/bounce/render/blender_render.py
-          cp nobody/plan_story.py engine/bounce/tools/plan_story.py
-          for f in nobody/faces/*.b64; do
+          cp namefall/blender_render.py engine/bounce/render/blender_render.py
+          cp namefall/plan_story.py engine/bounce/tools/plan_story.py
+          for f in namefall/faces/*.b64; do
             base64 -d "$f" > "engine/assets/generated/faces/$(basename "$f" .b64)"
           done
-          mkdir -p engine/bounce/clips/nobody-can-lie/audio
-          cp nobody/plan.json nobody/script.txt nobody/timings.json nobody/story.py \
-             engine/bounce/clips/nobody-can-lie/
+          mkdir -p engine/bounce/clips/name-fall/audio
+          cp namefall/plan.json namefall/script.txt namefall/timings.json namefall/story.py \
+             engine/bounce/clips/name-fall/
           cat > engine/settings.json <<'JSON'
           {"voice": {"provider": "edge", "speed": 1.1, "edge_voice": "en-US-AndrewNeural"},
            "blender": "/tmp/blender-4.0.2-linux-x64/blender", "render_jobs": 1}
           JSON
-          ls engine/bounce/clips/nobody-can-lie/
+          ls engine/bounce/clips/name-fall/
 
       - name: Install deps
         run: |
@@ -76,10 +76,10 @@ jobs:
         run: |
           for i in $(echo "${{ matrix.chunk.segs }}" | tr ',' ' '); do
             echo "=== segment $i ==="
-            SEG=$i xvfb-run -a python3 bounce/run.py bounce/clips/nobody-can-lie/story.py \
+            SEG=$i xvfb-run -a python3 bounce/run.py bounce/clips/name-fall/story.py \
               --fps 24 --res 1080x1920 --samples 24 --quality final --sheet-only \
-              --out bounce/clips/nobody-can-lie/segs/$i
-            ls bounce/clips/nobody-can-lie/segs/$i/frames | wc -l
+              --out bounce/clips/name-fall/segs/$i
+            ls bounce/clips/name-fall/segs/$i/frames | wc -l
           done
 
       - name: Pack frames as JPEG
@@ -88,8 +88,8 @@ jobs:
           mkdir -p "$GITHUB_WORKSPACE/pack"
           for i in $(echo "${{ matrix.chunk.segs }}" | tr ',' ' '); do
             mkdir -p "$GITHUB_WORKSPACE/pack/$i/frames"
-            cp bounce/clips/nobody-can-lie/segs/$i/bake.json "$GITHUB_WORKSPACE/pack/$i/"
-            for f in bounce/clips/nobody-can-lie/segs/$i/frames/*.png; do
+            cp bounce/clips/name-fall/segs/$i/bake.json "$GITHUB_WORKSPACE/pack/$i/"
+            for f in bounce/clips/name-fall/segs/$i/frames/*.png; do
               ffmpeg -v error -y -i "$f" -q:v 3 "$GITHUB_WORKSPACE/pack/$i/frames/$(basename "$f" .png).jpg"
             done
           done
@@ -121,4 +121,4 @@ jobs:
           gh release create "town-render-${{ github.run_id }}" town-frames.tar \
             --repo "${{ github.repository }}" \
             --title "town render ${{ github.run_id }}" \
-            --notes "nobody can lie memories frames run ${{ github.run_id }}"
+            --notes "name fall memories frames run ${{ github.run_id }}"

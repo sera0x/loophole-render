@@ -1,0 +1,4283 @@
+{
+ "cast": {
+  "hero": "milo",
+  "ben": "ben",
+  "zoe": "zoe",
+  "mayor": "mayor",
+  "teacher": "teacher",
+  "principal": "principal",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "In this town, nobody can tell a lie.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -7.0,
+     0,
+     0
+    ],
+    "hero": [
+     3,
+     0,
+     0
+    ],
+    "zoe": [
+     8,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -4.0,
+      3
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      3.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "You see, try, and the truth jumps out.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     5.300000000000001,
+     4.2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w5",
+     "pose": "facepalm"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ben said he finished his homework.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     4.2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.0999999999999999,
+      7.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "ots": "hero",
+     "side": "left",
+     "at": "w3",
+     "size": 0.32
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then, I did not start it.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "ben": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w1",
+     "pose": "facepalm"
+    },
+    {
+     "who": "hero",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Zoe never touched the cookie jar.",
+   "set": "dining_room",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "zoe": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.3,
+      3.2
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -7.0,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "prop:cookie jar",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then, I ate three cookies.",
+   "set": "dining_room",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "zoe": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug"
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w1",
+     "until": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": 0
+    },
+    {
+     "on": "prop:cookie jar",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So our town has one rule: say it true, or do not say it.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -7.0,
+     0,
+     0
+    ],
+    "ben": [
+     -2.3,
+     0,
+     0
+    ],
+    "zoe": [
+     2.4000000000000004,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -7.0,
+      3.2
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.3,
+      3.2
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4000000000000004,
+      3.2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -7.0,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w6"
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SAY IT TRUE",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "size": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It hangs in the school hall.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "ben": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SAY IT TRUE",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "size": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone except Mayor, who just smiles at the sign.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     3.0,
+     4.2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     0,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4,
+      1.8
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -7.0,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": "w4",
+     "size": 0.32
+    }
+   ],
+   "signs": [
+    {
+     "text": "SAY IT TRUE",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "size": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He waves, and walks away.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "walk",
+     "at": "w2",
+     "to": [
+      -2.3,
+      3.2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ask questions, all of them, even when nobody wants to hear another one from me.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -6.4,
+     9.4,
+     0
+    ],
+    "zoe": [
+     2.4000000000000004,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -7.0,
+      5.2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w8",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "hero",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "hero",
+     "ots": "ben",
+     "side": "right",
+     "at": "w6",
+     "size": 0.32
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w11"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Why, when, where, and how many?",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My friends call me Echo.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ],
+    "zoe": [
+     2.4000000000000004,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ECHO",
+     "over": "hero",
+     "size": 1.8
+    }
+   ]
+  },
+  {
+   "text": "Ben hid behind the slide, so I asked why he was hiding.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -13,
+     -6,
+     0
+    ],
+    "hero": [
+     -5,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -5,
+      2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -5,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w8",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "prop:slide",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ]
+  },
+  {
+   "text": "He said, I am hiding from you.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -7.0,
+     -4,
+     0
+    ],
+    "hero": [
+     -6.4,
+     0.20000000000000018,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Grandma says I ask too much, then says, ask the whole question.",
+   "set": "dining_room",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "grandma": [
+     -2.3,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w4",
+     "pose": "think"
+    },
+    {
+     "who": "grandma",
+     "do": "nod",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "grandma",
+     "ots": "hero",
+     "side": "right",
+     "at": "w6",
+     "size": 0.32
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "rocking chair",
+     "pos": [
+      3,
+      -1.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I kept asking anyway, every day.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -7.0,
+      5.2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": "w2",
+     "to": [
+      -2.3,
+      4.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Mayor came to school.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     -7.0,
+     0,
+     0
+    ],
+    "hero": [
+     -2.3,
+     2,
+     0
+    ],
+    "ben": [
+     9,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -7.0,
+      3.2
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -2.3,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "By the microphone, smiling.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w2",
+     "turn": -15
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "prop:microphone",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He said, a new slide is coming.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     9,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone cheered, and I asked when.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     -6.4,
+     6.2,
+     0
+    ],
+    "zoe": [
+     7.100000000000001,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "jump",
+     "at": "w1"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -7.0,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "ots": "ben",
+     "side": "left",
+     "at": "w4",
+     "size": 0.32
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mayor waved, and they cheered louder.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     0.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     9,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w2"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w4",
+     "pose": "arms_crossed"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He said, one ticket from every kid.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     2.4000000000000004,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kids ran with their tickets.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     9,
+     2,
+     0
+    ],
+    "zoe": [
+     13,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      13,
+      4
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I kept mine in my pocket.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     2.4000000000000004,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w2",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "ben",
+     "do": "give",
+     "at": "w1",
+     "to": "mayor",
+     "item": "ticket"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "left",
+     "at": "w3",
+     "size": 0.32
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "His sign said, NEW SLIDE FRIDAY, but never which one.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w6",
+     "pose": "think"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEW SLIDE FRIDAY",
+     "pos": [
+      0,
+      -4.5,
+      8.5
+     ],
+     "size": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Friday came.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -7.0,
+      5.2
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.3,
+      4.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Just the old slide.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w2",
+     "pose": "arms_crossed"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "ground",
+     "az": -45,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w2"
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Teacher asked where it was, and Mayor said, it is coming, which was true, somehow.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "teacher": [
+     3.0000000000000004,
+     3.2,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3.6000000000000005,
+      6.4
+     ]
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w10",
+     "pose": "facepalm"
+    }
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mayor",
+     "ots": "teacher",
+     "side": "right",
+     "at": "w6",
+     "size": 0.32
+    },
+    {
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w11"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Principal asked if workers were busy, and Mayor said, I am working on it, also true, also useless.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "principal": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.0999999999999999,
+      6.4
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      2.4000000000000004,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w8"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w12",
+     "pose": "facepalm"
+    }
+   ],
+   "shots": [
+    {
+     "on": "principal",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w5"
+    },
+    {
+     "on": "mayor",
+     "ots": "principal",
+     "side": "left",
+     "at": "w8",
+     "size": 0.32
+    },
+    {
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w13"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ben shouted, you lied to us, and Mayor smiled his biggest smile.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     3.0000000000000004,
+     3.2,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3.6000000000000005,
+      6.4
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w7",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mayor",
+     "ots": "ben",
+     "side": "right",
+     "at": "w7",
+     "size": 0.32
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He said, nobody here can lie.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     3.0000000000000004,
+     3.2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2.4000000000000004,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone nodded.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     -1,
+     0
+    ],
+    "zoe": [
+     7.100000000000001,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "nod",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Even Ben.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "nod",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That night, I thought hard.",
+   "set": "bedroom",
+   "place": {
+    "hero": [
+     -2,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2,
+      3.2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 35,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "lamp",
+     "pos": [
+      2,
+      -3,
+      3.15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night"
+  },
+  {
+   "text": "He never said when, where, or how many.",
+   "set": "bedroom",
+   "place": {
+    "hero": [
+     -4,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": 0,
+     "pose": "think"
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -4,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "lamp",
+     "pos": [
+      2,
+      -3,
+      3.15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night"
+  },
+  {
+   "text": "Ask the whole question.",
+   "set": "bedroom",
+   "place": {
+    "hero": [
+     -4,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "lamp",
+     "pos": [
+      2,
+      -3,
+      3.15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night"
+  },
+  {
+   "text": "The law stops false words, not missing words.",
+   "set": "bedroom",
+   "place": {
+    "hero": [
+     -4,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -4,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w5",
+     "pose": "think"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 35,
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "lamp",
+     "pos": [
+      2,
+      -3,
+      3.15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night"
+  },
+  {
+   "text": "Mayor was lying with the gaps.",
+   "set": "bedroom",
+   "place": {
+    "hero": [
+     -4,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "lamp",
+     "pos": [
+      2,
+      -3,
+      3.15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night"
+  },
+  {
+   "text": "Every single time.",
+   "set": "bedroom",
+   "place": {
+    "hero": [
+     -4,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "lamp",
+     "pos": [
+      2,
+      -3,
+      3.15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night"
+  },
+  {
+   "text": "Next morning, same speech, same smile.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     2.4000000000000004,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w3"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I walked right up front, ticket still in my pocket.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     3,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     2.4000000000000004,
+     2,
+     0
+    ],
+    "zoe": [
+     7.100000000000001,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -7.0,
+      6.2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w3",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked, is the slide coming today, and Mayor said, no.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w8",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    },
+    {
+     "on": "prop:slide",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The crowd went quiet.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ],
+    "ben": [
+     2.4000000000000004,
+     2,
+     0
+    ],
+    "zoe": [
+     7.100000000000001,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w2",
+     "turn": 15
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "hero",
+     "n": 6,
+     "cols": 4,
+     "gap": 4.6,
+     "back": 3.6,
+     "row": 4.2
+    }
+   ]
+  },
+  {
+   "text": "Nobody moved.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "ben": [
+     -2.3,
+     2,
+     0
+    ],
+    "zoe": [
+     2.4000000000000004,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody blinked.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "ben": [
+     -2.3,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked, is it coming this year, and Mayor said, no.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w8",
+     "face": "blank"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w8",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "left",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    },
+    {
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    },
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked, did you trade our tickets, and Mayor said, yes.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     3.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked, what did you get?",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "mayor": [
+     -6.4,
+     5.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "ots": "mayor",
+     "side": "left",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mayor pointed behind the doors.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     5,
+     1,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": "w2",
+     "to": [
+      5,
+      4.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    },
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pizza boxes, stacked to the ceiling.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "ben": [
+     -2.3,
+     2,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "prop:pizza box",
+     "size": "wide",
+     "height": "chest",
+     "az": -45,
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      0.55
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      1.1
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      1.65
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      2.2
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      2.75
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He said, pizza, lots of pizza.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     4.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "prop:pizza box",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      0.55
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      1.1
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      1.65
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      2.2
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      2.75
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody could pretend not to laugh.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -7.0,
+     1,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ],
+    "zoe": [
+     2.4000000000000004,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "jump",
+     "at": "w3"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      0.55
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      1.1
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      1.65
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      2.2
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      6,
+      -3,
+      2.75
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mayor sat on the old slide and opened one for everyone.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     -7.0,
+     2,
+     0
+    ],
+    "hero": [
+     -2.3,
+     2,
+     0
+    ],
+    "mayor": [
+     2.4000000000000004,
+     0,
+     0
+    ],
+    "ben": [
+     7.100000000000001,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box"
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "at": "w6",
+     "item": "pizza_slice",
+     "until": "w10"
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w8"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "at": "w5"
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w8"
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now Mayor answers whole questions, and his new sign says so.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -1.6999999999999997,
+     4.2,
+     0
+    ],
+    "mayor": [
+     -2.3,
+     0,
+     0
+    ],
+    "ben": [
+     2.4000000000000004,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.3,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    },
+    {
+     "on": "mayor",
+     "ots": "hero",
+     "side": "left",
+     "at": "w6",
+     "size": 0.32
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHOLE QUESTIONS",
+     "pos": [
+      0,
+      -4.5,
+      8.5
+     ],
+     "size": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And me?",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -2.3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I still ask everything.",
+   "set": "playground",
+   "place": {
+    "hero": [
+     -7.0,
+     2,
+     0
+    ],
+    "ben": [
+     -6.4,
+     6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -7.0,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "ots": "ben",
+     "side": "right",
+     "at": 0,
+     "size": 0.32
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w2"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ben still hides behind the slide, and still tells me why.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -13,
+     -6,
+     0
+    ],
+    "hero": [
+     -5,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -5,
+      2
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -5,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "prop:slide",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      7,
+      -5,
+      0
+     ],
+     "yaw": -20
+    }
+   ]
+  }
+ ]
+}

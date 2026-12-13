@@ -1,0 +1,123 @@
+name: render-town-cafeteria
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'render-request-town.json'
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.make.outputs.matrix }}
+    steps:
+      - id: make
+        run: |
+          python3 - <<'PY'
+          import json, os
+          segs = list(range(66))
+          n = 20
+          chunks = [segs[i::n] for i in range(n)]
+          matrix = {"chunk": [{"id": i, "segs": ",".join(map(str, c))} for i, c in enumerate(chunks)]}
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(matrix) + "\n")
+          print(matrix)
+          PY
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone Town Story Engine and overlay cafeteria
+        run: |
+          git clone -q --depth 1 https://github.com/CocajolaOffical/town-story-engine.git engine
+          cp cafeteria/blender_render.py engine/bounce/render/blender_render.py
+          for f in cafeteria/faces/*.b64; do
+            base64 -d "$f" > "engine/assets/generated/faces/$(basename "$f" .b64)"
+          done
+          mkdir -p engine/bounce/clips/cafeteria-memories/audio
+          cp cafeteria/plan.json cafeteria/script.txt cafeteria/timings.json cafeteria/story.py \
+             engine/bounce/clips/cafeteria-memories/
+          cat > engine/settings.json <<'JSON'
+          {"voice": {"provider": "edge", "speed": 1.1, "edge_voice": "en-US-AndrewNeural"},
+           "blender": "/tmp/blender-4.0.2-linux-x64/blender", "render_jobs": 1}
+          JSON
+          ls engine/bounce/clips/cafeteria-memories/
+
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends \
+            xvfb libgl1 libegl1 libxrender1 libxxf86vm1 libxfixes3 libxi6 ffmpeg
+          pip install -q numpy pillow opencv-python-headless scipy
+
+      - name: Download Blender 4.0.2
+        run: |
+          cd /tmp
+          (curl -fsSL -o blender.tar.xz https://download.blender.org/release/Blender4.0/blender-4.0.2-linux-x64.tar.xz \
+            || curl -fsSL -o blender.tar.xz https://ftp.nluug.nl/pub/graphics/blender/release/Blender4.0/blender-4.0.2-linux-x64.tar.xz)
+          tar -xf blender.tar.xz
+          /tmp/blender-4.0.2-linux-x64/blender --version | head -1
+
+      - name: Render segments ${{ matrix.chunk.segs }}
+        working-directory: engine
+        run: |
+          for i in $(echo "${{ matrix.chunk.segs }}" | tr ',' ' '); do
+            echo "=== segment $i ==="
+            SEG=$i xvfb-run -a python3 bounce/run.py bounce/clips/cafeteria-memories/story.py \
+              --fps 24 --res 1080x1920 --samples 24 --quality final --sheet-only \
+              --out bounce/clips/cafeteria-memories/segs/$i
+            ls bounce/clips/cafeteria-memories/segs/$i/frames | wc -l
+          done
+
+      - name: Pack frames as JPEG
+        working-directory: engine
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/pack"
+          for i in $(echo "${{ matrix.chunk.segs }}" | tr ',' ' '); do
+            mkdir -p "$GITHUB_WORKSPACE/pack/$i/frames"
+            cp bounce/clips/cafeteria-memories/segs/$i/bake.json "$GITHUB_WORKSPACE/pack/$i/"
+            for f in bounce/clips/cafeteria-memories/segs/$i/frames/*.png; do
+              ffmpeg -v error -y -i "$f" -q:v 3 "$GITHUB_WORKSPACE/pack/$i/frames/$(basename "$f" .png).jpg"
+            done
+          done
+          du -sh "$GITHUB_WORKSPACE/pack"; find "$GITHUB_WORKSPACE/pack" -name '*.jpg' | wc -l
+
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: town-frames-${{ matrix.chunk.id }}
+          path: pack/
+          retention-days: 1
+
+  collect:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: town-frames-*
+          path: frames
+          merge-multiple: true
+      - name: Tar and publish release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          find frames -name '*.jpg' | wc -l
+          tar -cf town-frames.tar -C frames .
+          ls -la town-frames.tar
+          gh release create "town-render-${{ github.run_id }}" town-frames.tar \
+            --repo "${{ github.repository }}" \
+            --title "town render ${{ github.run_id }}" \
+            --notes "cafeteria memories frames run ${{ github.run_id }}"

@@ -128,6 +128,9 @@ def _at(b, v, T0):
 # ------------------------------------------------------------------ story helpers (segment-local times)
 
 def fall_now(S, a, t, face="love", direction=1):
+    # grounded fall (Excel 2026-12-13: floating): small leg kick, quick flop, legs rest ON floor.
+    # Default legs_up -74/5fr hang read as horizontal hover in stills.
+    FL.P.update(legs_up=(-30.0, -24.0), legs_hang_fr=3.0, legs_rest=0.0)
     t0 = t - 5 * F
     if face:
         a.face(t0 - F, face)
@@ -524,7 +527,14 @@ def build_beat(plan, i):
         elif verb == "backwards":
             backwards(a, t, t + d.get("dur", 1.4), d.get("dist", 5.0))
         elif verb == "get_up":
-            FL.get_up(a, t, scene=S)
+            if d.get("lying"):  # segment starts fresh standing; pre-pose flat on floor first
+                a.set_pivot(t, 3.0)
+                a.key(t, {"torso.pitch": 90.0, "legs.swing": 0.0, "legs.raise": 4.0,
+                          "arms.swing": (-4.0, -2.0), "arms.raise": (118.0, 104.0),
+                          "head.nod": 0.0, "root.z": 0.0})
+                FL.get_up(a, t + 0.35, scene=S)
+            else:
+                FL.get_up(a, t, scene=S)
         elif verb == "help_up":
             tg = actors[d["target"]]
             reach_down(a, t)

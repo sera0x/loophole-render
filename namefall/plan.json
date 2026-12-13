@@ -97,7 +97,8 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": 0
+     "at": 0,
+     "lying": true
     },
     {
      "who": "ben",
@@ -439,15 +440,6 @@
     },
     {
      "who": "leo",
-     "do": "point",
-     "at": "w5",
-     "xy": [
-      -7.0,
-      10
-     ]
-    },
-    {
-     "who": "leo",
      "do": "face",
      "at": 0,
      "face": "shock"
@@ -455,7 +447,7 @@
     {
      "who": "leo",
      "do": "fall",
-     "at": "w0"
+     "at": "w1"
     }
    ],
    "shots": [
@@ -467,7 +459,7 @@
       "zoe"
      ],
      "size": "wide",
-     "height": "chest",
+     "height": "ground",
      "az": 55,
      "move": "hold"
     }
@@ -496,16 +488,8 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": 0
-    },
-    {
-     "who": "leo",
-     "do": "point",
      "at": 0,
-     "xy": [
-      -7.0,
-      10
-     ]
+     "lying": true
     },
     {
      "who": "ben",
@@ -516,7 +500,7 @@
     {
      "who": "leo",
      "do": "hold",
-     "at": 0,
+     "at": "w6",
      "item": "homework"
     }
    ],
@@ -579,15 +563,6 @@
     },
     {
      "who": "leo",
-     "do": "point",
-     "at": "w3",
-     "xy": [
-      -7.0,
-      10
-     ]
-    },
-    {
-     "who": "leo",
      "do": "face",
      "at": 0,
      "face": "shock"
@@ -595,7 +570,7 @@
     {
      "who": "leo",
      "do": "fall",
-     "at": "w0"
+     "at": "w2"
     }
    ],
    "shots": [
@@ -639,7 +614,8 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": 0
+     "at": 0,
+     "lying": true
     },
     {
      "who": "mia",
@@ -766,24 +742,6 @@
    },
    "do": [
     {
-     "who": "leo",
-     "do": "point",
-     "at": 0,
-     "xy": [
-      -7.0,
-      10
-     ]
-    },
-    {
-     "who": "leo",
-     "do": "point",
-     "at": "w2",
-     "xy": [
-      -7.0,
-      10
-     ]
-    },
-    {
      "who": "ben",
      "do": "pose",
      "at": "w3",
@@ -798,7 +756,7 @@
     {
      "who": "leo",
      "do": "fall",
-     "at": "w0"
+     "at": "w4"
     }
    ],
    "shots": [
@@ -806,16 +764,9 @@
      "at": 0,
      "on": "leo",
      "size": "wide",
-     "height": "chest",
+     "height": "ground",
      "az": 55,
      "move": "hold"
-    },
-    {
-     "on": "ben",
-     "size": "close",
-     "height": "chest",
-     "az": -45,
-     "at": "w3"
     }
    ],
    "look": "day",
@@ -860,7 +811,8 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": 0
+     "at": 0,
+     "lying": true
     },
     {
      "who": "ben",
@@ -1952,11 +1904,6 @@
      "do": "pose",
      "at": "w10",
      "pose": "facepalm"
-    },
-    {
-     "who": "leo",
-     "do": "fall",
-     "at": "w2"
     }
    ],
    "shots": [
@@ -3020,11 +2967,6 @@
      "do": "face",
      "at": 0,
      "face": "blank"
-    },
-    {
-     "who": "leo",
-     "do": "fall",
-     "at": "w2"
     }
    ],
    "shots": [
@@ -3075,11 +3017,6 @@
      "do": "face",
      "at": "w1",
      "face": "sus"
-    },
-    {
-     "who": "leo",
-     "do": "fall",
-     "at": "w2"
     }
    ],
    "life": [
@@ -3507,12 +3444,6 @@
     },
     {
      "who": "leo",
-     "do": "pose",
-     "at": "w4",
-     "pose": "shrug"
-    },
-    {
-     "who": "leo",
      "do": "face",
      "at": 0,
      "face": "shock"
@@ -3520,7 +3451,7 @@
     {
      "who": "leo",
      "do": "fall",
-     "at": "w0"
+     "at": "w2"
     }
    ],
    "shots": [
@@ -3573,7 +3504,8 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": 0
+     "at": 0,
+     "lying": true
     },
     {
      "who": "ben",
@@ -3780,15 +3712,6 @@
    "do": [
     {
      "who": "leo",
-     "do": "point",
-     "at": 0,
-     "xy": [
-      -7.0,
-      10
-     ]
-    },
-    {
-     "who": "leo",
      "do": "face",
      "at": 0,
      "face": "shock"
@@ -3796,13 +3719,23 @@
     {
      "who": "leo",
      "do": "fall",
-     "at": "w0"
+     "at": "w1"
     }
    ],
    "look": "day",
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 55,
+     "move": "hold"
+    }
    ]
   },
   {
@@ -3824,12 +3757,13 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": 0
+     "at": 0,
+     "lying": true
     },
     {
      "who": "leo",
      "do": "walk",
-     "at": 0,
+     "at": "w3",
      "to": [
       -5,
       2
@@ -3838,7 +3772,7 @@
     {
      "who": "leo",
      "do": "point",
-     "at": "w4",
+     "at": "w6",
      "xy": [
       -5,
       10
@@ -4141,15 +4075,6 @@
     },
     {
      "who": "leo",
-     "do": "point",
-     "at": "w3",
-     "xy": [
-      -7.0,
-      10
-     ]
-    },
-    {
-     "who": "leo",
      "do": "face",
      "at": 0,
      "face": "shock"
@@ -4157,23 +4082,17 @@
     {
      "who": "leo",
      "do": "fall",
-     "at": "w0"
+     "at": "w0+0.35"
     }
    ],
    "shots": [
     {
      "on": "leo",
      "size": "wide",
-     "height": "chest",
-     "az": -30,
-     "at": 0
-    },
-    {
-     "on": "prop:cookie jar",
-     "size": "medium",
-     "height": "chest",
-     "az": -30,
-     "at": "w3"
+     "height": "ground",
+     "az": -35,
+     "at": 0,
+     "move": "hold"
     }
    ],
    "props": [

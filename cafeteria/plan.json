@@ -1,0 +1,4281 @@
+{
+ "cast": {
+  "hero": "milo",
+  "ben": "ben",
+  "priya": "mia",
+  "hart": "teacher",
+  "bell": "lunchlady",
+  "young": "tess",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "In this world, our cafeteria serves memories.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     -2,
+     0
+    ],
+    "ben": [
+     4,
+     -2,
+     0
+    ],
+    "bell": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "carry",
+     "to": [
+      -4,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "carry",
+     "to": [
+      4,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 50,
+     "at": "w3",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "You see, every lunch tastes like somebody's yesterday.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "bell": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Tomato soup means a rainy birthday.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "priya",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "priya",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "RAINY BIRTHDAY",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Pizza means a first bike ride.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FIRST BIKE",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ],
+   "props": [],
+   "not_shown": {
+    "bike": "memory named in narration, sign shows it",
+    "ride": "memory named in narration"
+   }
+  },
+  {
+   "text": "And custard always means Grandma's kitchen.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "grandma": [
+     1.5,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GRANDMA'S KITCHEN",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ],
+   "not_shown": {
+    "kitchen": "memory named in narration, grandma + sign show it"
+   }
+  },
+  {
+   "text": "One bite, and you live it.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And there's only one rule.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "bell": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bell",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "angry"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Finish your tray.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FINISH YOUR TRAY",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Leave a memory unfinished, and it follows you home.",
+   "set": "school_hall",
+   "place": {
+    "hero": [
+     -6,
+     0.5,
+     0
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "follow": true
+    }
+   ],
+   "not_shown": {
+    "home": "walking home through hall, memory follows"
+   }
+  },
+  {
+   "text": "But here's the weird part.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Plain bread tastes like nothing.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "neutral",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "name": "bread",
+     "pos": [
+      -4,
+      -0.8,
+      3.1
+     ],
+     "size": [
+      1.4,
+      0.9,
+      0.6
+     ],
+     "color": "#e8c07a"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Not a birthday.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Not a bike ride.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ],
+   "props": [],
+   "not_shown": {
+    "bike": "memory named in narration, sign shows it",
+    "ride": "memory named in narration"
+   }
+  },
+  {
+   "text": "Just bread.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "neutral",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "name": "bread",
+     "pos": [
+      -4,
+      -0.8,
+      3.1
+     ],
+     "size": [
+      1.4,
+      0.9,
+      0.6
+     ],
+     "color": "#e8c07a"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And me, I only eat plain bread.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I chew slower than anyone alive.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "One roll takes me all lunch.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ALL LUNCH",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Ben finishes three trays before my second bite.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      4.5,
+      0.5,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      6,
+      0.5,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.5,
+      -1,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He calls me Slow-Mo.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SLOW-MO",
+     "pos": [
+      -3.6,
+      0.5,
+      7.4
+     ],
+     "color": "#ffd23c",
+     "size": 0.38
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Now everyone calls me Slow-Mo.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "priya",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SLOW-MO",
+     "pos": [
+      -3.6,
+      0.5,
+      7.4
+     ],
+     "color": "#ffd23c",
+     "size": 0.38
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Grandma always says one thing.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "grandma": [
+     1.5,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Chew slow, food remembers who stayed.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "grandma": [
+     1.5,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "CHEW SLOW",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mrs Bell cooks every memory herself.",
+   "set": "cafeteria",
+   "place": {
+    "bell": [
+     0,
+     -3.2,
+     0
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "bell",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w2"
+    },
+    {
+     "who": "bell",
+     "do": "face",
+     "face": "neutral",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "tray",
+     "pos": [
+      2,
+      -3.2,
+      3.1
+     ],
+     "scale": 2.2
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "bell",
+      "prop:tray"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Her own tray always sits full, untouched.",
+   "set": "cafeteria",
+   "place": {
+    "bell": [
+     0,
+     -3.2,
+     0
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "bell",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.5,
+      -3.2,
+      3.1
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "UNTOUCHED",
+     "pos": [
+      2.5,
+      -3,
+      7
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "bell",
+      "prop:tray"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "bell",
+      "prop:tray"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": -35,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Every Friday, the menu board had a name in big chalk letters.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "bell": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5"
+    },
+    {
+     "who": "bell",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FRIDAY: PIZZA DAY",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Then came Friday.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FRIDAY",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The board had no name, just one grey stew.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "bell": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Ben took the biggest bite and everyone followed.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "priya",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w4"
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "We were standing in the same cafeteria, but the tables were empty.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And the clock had stopped at noon.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "12:00",
+     "pos": [
+      0,
+      -4,
+      9
+     ],
+     "color": "#9fd8ff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "A young Mrs Bell stirred one huge pot for the whole school.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w3",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "young",
+      "prop:pot"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "young",
+      "prop:pot"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "But snow had closed every road.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "snow",
+     "pos": [
+      -9,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      -3,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      3,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      9,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOW",
+     "pos": [
+      0,
+      3.8,
+      6
+     ],
+     "color": "#ffffff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "young",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "not_shown": {
+    "road": "snow piles + sign, roads off-screen"
+   }
+  },
+  {
+   "text": "Nobody came.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "snow",
+     "pos": [
+      -9,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      -3,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      3,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      9,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "shots": [
+    {
+     "on": "young",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "young",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Nobody ate.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "young",
+     "do": "nod",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2,
+      -2.5,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "young",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "young",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ],
+   "not_shown": {
+    "ate": "nobody ate is the point, empty tray shown"
+   }
+  },
+  {
+   "text": "And every time she sat down, the memory started again.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w5",
+     "face": "sad"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    },
+    {
+     "who": "young",
+     "do": "sit",
+     "on": "floor",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "signs": [
+    {
+     "text": "AGAIN...",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#9fd8ff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Ben ran for the door, but it opened into the same cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -7,
+     0.5,
+     0
+    ],
+    "hero": [
+     3,
+     -3.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      6,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      8,
+      0.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ]
+  },
+  {
+   "text": "Priya shouted for help.",
+   "set": "cafeteria",
+   "place": {
+    "priya": [
+     8,
+     1,
+     -25
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "priya",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Her voice came out as the lunch bell.",
+   "set": "cafeteria",
+   "place": {
+    "priya": [
+     8,
+     1,
+     -25
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "priya",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "DING!",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mr Hart blew his whistle, and the stew bubbled louder.",
+   "set": "cafeteria",
+   "place": {
+    "hart": [
+     -8,
+     1,
+     25
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hart",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "We were stuck inside an unfinished lunch.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    },
+    {
+     "who": "priya",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "That's when I understood.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "think",
+     "at": "w2"
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The stew was not just her memory.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "stew",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "young",
+      "prop:stew"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "It was her unfinished tray.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "young",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2,
+      -2.5,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "young",
+      "prop:tray"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She had served it every year, hoping somebody would finally stay and finish it with her.",
+   "set": "cafeteria",
+   "place": {
+    "young": [
+     3,
+     -2.5,
+     -10
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w2",
+     "face": "sad"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "sad",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    },
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Plain bread had no memory.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "neutral",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "It was still waiting to make one.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "A NEW MEMORY",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I took one tiny bite and chewed as slow as I could.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Slow chewing made the memory slow down too.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I tore my roll in half and gave half to young Mrs Bell.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -1,
+     0.5,
+     45
+    ],
+    "young": [
+     3,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "give",
+     "to": "young",
+     "item": "cookie",
+     "at": "w5"
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "young",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "at": 0
+    },
+    {
+     "on": "young",
+     "size": "close",
+     "height": "chest",
+     "az": 60,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "She shook her head.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "sad"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The clock started ticking backwards.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "11:59... 11:58...",
+     "pos": [
+      0,
+      -4,
+      9
+     ],
+     "color": "#9fd8ff",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "So I sat down beside her.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -3,
+     1.5,
+     45
+    ],
+    "young": [
+     3,
+     -0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "to": [
+      -0.5,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "neutral",
+     "at": "w5"
+    },
+    {
+     "who": "hero",
+     "do": "sit",
+     "on": "floor",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "young",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Chew slow, food remembers who stayed.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "CHEW SLOW",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Bite.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "neutral",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Chew.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "young",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w2"
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Wait.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "young": [
+     3,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "young",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w3"
+    },
+    {
+     "who": "young",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "pot",
+     "pos": [
+      5,
+      -4,
+      2.6
+     ],
+     "size": [
+      3.2,
+      3.2,
+      1.6
+     ],
+     "color": "#8a8f98"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      -9,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      -3,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      3,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "name": "snow",
+     "pos": [
+      9,
+      3.8,
+      0
+     ],
+     "size": [
+      3.4,
+      1.6,
+      1.0
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Slowly, she picked up her spoon.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w0",
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "DING!",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "We finished the whole pot together, and the snow stopped falling.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -2.5,
+      -1,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.5,
+      -1,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      5.5,
+      0,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ],
+   "not_shown": {
+    "falling": "snow stopping, piles remain"
+   }
+  },
+  {
+   "text": "Ding!",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "We woke up at our tables.",
+   "set": "cafeteria",
+   "place": {
+    "bell": [
+     0,
+     -3.2,
+     0
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "bell",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bell",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.5,
+      -3.2,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Every tray was empty.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "bell": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "bell",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MRS BELL'S FRIDAY STEW",
+     "pos": [
+      0,
+      -4,
+      8.5
+     ],
+     "color": "#ffd23c",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mrs Bell was smiling by the counter, and her own tray was empty too.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "priya": [
+     8,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "priya",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w2"
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Now the board says Mrs Bell's Friday Stew.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      4.5,
+      0.5,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      6,
+      0.5,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Everyone asks for a roll with it.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -4,
+     0.5,
+     15
+    ],
+    "ben": [
+     4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "give",
+     "to": "hero",
+     "item": "cookie",
+     "at": "w4"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 55,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Ben still eats three trays fast.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     4,
+     0.5,
+     -15
+    ],
+    "hero": [
+     -4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      4.5,
+      0.5,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      6,
+      0.5,
+      3.1
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.5,
+      -1,
+      3.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But he always saves me the bread.",
+   "set": "cafeteria",
+   "place": {
+    "hero": [
+     -3,
+     0.5,
+     10
+    ],
+    "ben": [
+     3,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "give",
+     "to": "hero",
+     "item": "cookie",
+     "at": "w4"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 55,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
